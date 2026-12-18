@@ -1,0 +1,2 @@
+obj-m += snd-usb-us144.o
+snd-usb-us144-y := us144.o
